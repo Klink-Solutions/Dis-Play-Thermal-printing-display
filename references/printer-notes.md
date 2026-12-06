@@ -2,22 +2,20 @@
 
 Source: `printer-manual-CSN-A2.pdf` (Cashino CSN-A2 user manual, v4.0, 70 pages).
 The printer being bought is a GOOJPRT QR701, a *different* model. The manual is a
-stand-in because these modules usually share the same ESC/POS firmware family.
-Verify everything below on the real unit with its self-test page (hold FEED while
-powering on) before relying on it.
+stand-in because these modules  share the same ESC/POS firmware family.
 
-## Hardware facts (manual pp. 4, 7-10)
+## Hardware facts 
 - Paper 58 mm, print width 48 mm = 384 dots/line (8 dots/mm, 203 dpi). Max roll diameter 39 mm.
 - Input power (VH): DC 5-9 V. Speed 60 mm/s; max 80 mm/s at 8.5 V. Higher voltage = faster and darker.
 - TTL connector (CN4, 4-pin PH2.0): 1 = +3.3 V, 2 = TXD (printer out), 3 = RXD (printer in), 4 = GND.
   The logic level is 3.3 V, so it connects straight to an ESP32 with no divider.
   Power is a separate connector (J3: VH, GND).
 - 6-pin variant (TTL/RS232 header): 1 GND, 2 NULL, 3 VH, 4 GND, 5 RXD, 6 TXD.
-- Default baud rate for this family is 9600. Confirm on the self-test page.
+- Default baud rate for this family is 9600. 
 - Status LED blinks: 1 = OK, 2 = mechanism/temperature low, 3 = no paper, 5 = overheated.
 - Print head must stay under 65 C: avoid long continuous solid-black printing (p. 11).
 
-## Commands we will use (decimal)
+## Commands
 | Purpose | Command | Notes |
 |---|---|---|
 | Initialize | `27 64` (ESC @) | Send first, every job |
@@ -32,21 +30,21 @@ powering on) before relying on it.
 | Heating params | `27 55 n1 n2 n3` (ESC 7) | see power notes |
 | Paper/status | `27 118 n` (ESC v) / `29 114 1` (GS r) | printer replies with 1 byte |
 | Test page | `18 84` (DC2 T) | |
-| Barcode | `29 107 ...` (GS k) | CODE128 etc. (pp. 42-47) |
+| Barcode | `29 107 ...` (GS k) | CODE128 etc. |
 
 German text note: the default code page is CP437. Umlauts and sharp-s print
 correctly on CP437/CP850/WCP1252 if you convert the UTF-8 text first.
 
-## Custom graphics (for weather, transit, logos)
-Use GS v 0 (manual p. 33):
+## Custom graphics 
+Use GS v 0 :
 - Width: 384 px max = 48 bytes per row. xL = 48, xH = 0.
 - Height: any number of rows, yL + yH x 256 (max 4095 per command).
 - Each byte holds 8 horizontal pixels, MSB on the left; bit 1 = black dot.
 - Pipeline: render image -> grayscale -> dither (Floyd-Steinberg) -> 1-bit -> pack bytes -> send in chunks.
 - Large images should be sent in bands of about 24-64 rows with a short pause between bands.
-- NV (flash) logo: FS q defines, FS p prints (p. 35-38). Flash wear: write at most about 10 times a day.
+- NV (flash) logo: FS q defines, FS p prints . Flash wear: write at most about 10 times a day.
 
-## Power notes (manual p. 48)
+## Power notes 
 `ESC 7 n1 n2 n3`: n1 = max simultaneously heated dots / 8 minus 1 (default 7 = 64 dots),
 n2 = heating time (x10 us, default 80), n3 = heating interval (x10 us, default 2).
 Lower n1 = lower peak current but slower on dark lines. It is the printer's own
