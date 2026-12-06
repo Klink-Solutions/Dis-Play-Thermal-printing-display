@@ -24,13 +24,13 @@
 
 **1.9h**
 
-I started by defining the project goals for this project - Witten on a good old piece of paper!
+I started by defining the project goals for this project - Witten on a good old piece of paper!  
 
 ![Thermal Printer Setup Notes](https://halflife.hackclub-assets.com/sessions/afB45WLTnSAsFqrMq92IoTER2dLA2UXI/360fb2a9edeb7653727e962943b57d6ebe8293720bd2f79e4dc7cb3812737587.jpg)
 
 My core ideas include:
 * A physical messaging system to connect back to a more physical connection of text.
-* Stand alone capability anywhere in the world with a single usb-c port for power & programming.
+* Stand alone capability anywhere in the world with a single usb-c port for power & programming. 
 * Low cost - remain within the tier 1 project budget for core components.
 * Simple physical user interface with a singular button for printing & remote app? - access to change print settings and content ( maybe even send messages to other users?)
 * Provide short easy to understand message to your mornings ie Weather report, Transit times, Daily quote.
@@ -46,7 +46,7 @@ For my microcontroller I most likely go with an esp32 C3 with an antenna so I ca
 
 **3h**
 
-Today I whipped up the quite simple schematic of how I will wire everything together
+Today I whipped up the quite simple schematic of how I will wire everything together 
 
 ![Screenshot 2026-10-30 at 00.28.44](https://halflife.hackclub-assets.com/sessions/afB45WLTnSAsFqrMq92IoTER2dLA2UXI/2c1b85fac1bd4af647119acf1b5b79e9327ba99f50a921ce50f68a933b440907.png)
 
@@ -65,12 +65,12 @@ I also found an api that I can use for my weather data and looked into making cu
 
 ![Screenshot 2026-11-02 at 00.00.12](https://halflife.hackclub-assets.com/sessions/afB45WLTnSAsFqrMq92IoTER2dLA2UXI/236a93e17029393dfdf2e99a613c8eeac3b8d82fd927a44b579a9801b0bdf653.png)
 
-I was seriously running out of time on the project with all the other stuff piling up to me this week... I had started on making another fancy box for my design that lead me down an entire rabbit hole of adding aled progress bar to the design... how to do this either with a custom PCB or a led strip (luckily i did not fal ltaht deep into that hole as to actually start that) so for this initial version of the project it will still be functional and .... "it's totally meant to be built into a wall" or something - really want the weather coming out of the wall.. Haha...
+I was seriously running out of time on the project with all the other stuff piling up to me this week... I had started on making another fancy box for my design that lead me down an entire rabbit hole of adding aled progress bar to the design... how to do this either with a custom PCB or a led strip (luckily i did not fal ltaht deep into that hole as to actually start that) so for this initial version of the project it will still be functional and .... "it's totally meant to be built into a wall" or something - really want the weather coming out of the wall.. Haha... 
 ![Screenshot 2026-11-01 at 21.41.04](https://halflife.hackclub-assets.com/sessions/afB45WLTnSAsFqrMq92IoTER2dLA2UXI/602cf4274188a6874762701e0c2c69da2c02d36d5645567e4f9972fab882dbc9.png)
 
 then I looked into if I really did need a separate 9v power supply and then a step down converter to get the 5 or 3.3V directly for my esp - my research found that the printer will still reliably run off the 5V with the only caveat being a slight less dark printing result - and in an effort to stay udnr $30 Iso decided that change would not be necessary for this version.
 
-With that cleared I put the rest of my time to coding  ...
+With that cleared I put the rest of my time to coding  ... 
 
 I chose my weather API  https://open-meteo.com/
 
@@ -79,5 +79,6 @@ I chose my weather API  https://open-meteo.com/
 a lot of the code i had to work with Ai and a mentor on but the end look in the html is ok now
 
 ![Screenshot 2026-11-02 at 00.01.58](https://halflife.hackclub-assets.com/sessions/afB45WLTnSAsFqrMq92IoTER2dLA2UXI/d9e0e08800a3cbc6ed38c54d281391d9df9b2ed3571b9a9454520898991ca921.png)
+
 
 I need to overall better my time management... But I hope it works?
