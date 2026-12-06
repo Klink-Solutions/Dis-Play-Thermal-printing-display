@@ -2,7 +2,7 @@
 ### Recipte printer notes to star your day!
 A small hardware and firmware project to print daily weather report to your life!
 <img width="506" height="783" alt="Screenshot 2026-11-02 at 00 01 58" src="https://github.com/user-attachments/assets/6077fa7e-ae3f-4bd9-b95c-d2540cdd14e0" />
-<img width="884" height="608" alt="Screenshot 2026-11-02 at 00 09 57" src="https://github.com/user-attachments/assets/d5dfc7b8-2abb-4fce-89ac-3aa6ac4f67ff" />
+<img width="1285" height="887" alt="Screenshot 2026-12-06 at 11 34 46" src="https://github.com/user-attachments/assets/b2cf4666-d225-44e3-b56a-57aa4e328b8a" />
 
 
 ## What is this?
@@ -31,16 +31,16 @@ The future goals:
 
 
 ## BOM 
-|Reference Designators|Quantity|Description                                               |FIELD4|Value |
-|---------------------|--------|----------------------------------------------------------|------|------|
-|C1, C3               |2       |Capacitor - Generic                                       |      |100uF |
-|C2                   |1       |Capacitor - Generic                                       |      |1000uF|
-|D1                   |1       |Intelligent control LED integrated light source           |      |WS2812|
-|J2                   |1       |USB Type C 16Pin Connector                                |      |      |
-|JP1                  |1       |Pin Header                                                |      |      |
-|S1                   |1       |Tactile Switch Contact                                    |      |      |
-|U1                   |1       |Seeed Studio XIAO Series Through-hole Footprint and Symbol|      |      |
-|P1                   |1       |Thermal printer                                           |      |      |
+|Reference Designators|Quantity|Description                                               |Cost/On Hand|Value |Link |
+|---------------------|--------|----------------------------------------------------------|------------|------|-----|
+|C1, C3               |2       |Capacitor - Generic                                       |On Hand |100uF ||
+|C2                   |1       |Capacitor - Generic                                       |On Hand |1000uF||
+|D1                   |1       |RGB LED|On Hand|      ||
+|J2                   |1       |USB Type C Breakout board|$7.35|      |https://www.amazon.de/-/en/Youmile-Pieces-Breakout-Welding-Connector/dp/B0DBQ6XBDG?th=1|
+|JP1                  |1       |Pin Header 1X6|On Hand      |      ||
+|S1                   |1       |Contact switch|On Hand|      ||
+|U1                   |1       |Esp32 |On Hand|      ||
+|P1                   |1       |GOOJPRT QR701 Thermal Printer Module - TTL |$21.60|      |https://de.aliexpress.com/item/1005004161681842|
 
 ## Help
 
