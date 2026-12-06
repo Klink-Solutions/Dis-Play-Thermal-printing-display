@@ -23,8 +23,9 @@ The future goals:
 |[designer/](designer/)| The recipte designer HTML|
 |[firmware/](firmwear/)| Arduino file for on device weather fetch|
 |[refrences/](refrences/)| Refrences|
+|[schematics/](schematics/)| Schematics|
 |[BOM.md](BOM.md)|	Bill of materials Halflife|
-[Thermal printer v1.csv](Thermalprinterv1.csv )|	Full bill of materials|
+[Thermal printer BOM.csv](ThermalprinterBOM.csv )|	Full bill of materials|
 |[JOURNAL.md](JOURNAL.md)|	Devlog, synced from Half Life|
 |[LICENSE](LICENSE)|	MIT licence|
 |[README.md](README.md)| You are here|
